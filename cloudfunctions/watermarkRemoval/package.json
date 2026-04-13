@@ -1,0 +1,9 @@
+{
+  "name": "watermarkRemoval",
+  "version": "1.0.0",
+  "description": "水印去除云函数 - 使用 FFmpeg delogo 滤镜按时间段去除水印",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

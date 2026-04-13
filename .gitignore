@@ -1,0 +1,20 @@
+# WeChat Miniprogram
+/cloudfunctions/node_modules/
+/node_modules/
+.DS_Store
+*.log
+
+# WeChat developer tools
+*.wxvp
+debug/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+
+# Build outputs
+dist/
+
+# Cloud development
+.env

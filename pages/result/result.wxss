@@ -1,0 +1,141 @@
+.container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #FFF7F0 0%, #FFFFFF 100%);
+  padding: 40rpx;
+  box-sizing: border-box;
+}
+
+.success-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 50rpx;
+}
+
+.success-icon {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #FF6B35, #FF8C5A);
+  color: #fff;
+  font-size: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24rpx;
+  box-shadow: 0 8rpx 30rpx rgba(255, 107, 53, 0.4);
+}
+
+.success-title {
+  font-size: 44rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 12rpx;
+}
+
+.success-subtitle {
+  font-size: 26rpx;
+  color: #999;
+}
+
+.video-section {
+  width: 100%;
+  height: 450rpx;
+  background: #000;
+  border-radius: 24rpx;
+  overflow: hidden;
+  margin-bottom: 40rpx;
+  box-shadow: 0 8rpx 30rpx rgba(0, 0, 0, 0.15);
+}
+
+.video-section video {
+  width: 100%;
+  height: 100%;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 24rpx;
+  margin-bottom: 50rpx;
+}
+
+.btn-save,
+.btn-share {
+  flex: 1;
+  height: 88rpx;
+  background: #fff;
+  border-radius: 44rpx;
+  font-size: 28rpx;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2rpx solid #E0E0E0;
+  box-shadow: 0 4rpx 15rpx rgba(0, 0, 0, 0.05);
+}
+
+.btn-save::after,
+.btn-share::after {
+  border: none;
+}
+
+.subtitle-preview {
+  background: #fff;
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 40rpx;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 20rpx;
+}
+
+.subtitle-list {
+  max-height: 300rpx;
+}
+
+.subtitle-item {
+  display: flex;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #F5F5F5;
+}
+
+.subtitle-time {
+  font-size: 22rpx;
+  color: #999;
+  width: 120rpx;
+  flex-shrink: 0;
+}
+
+.subtitle-text {
+  font-size: 26rpx;
+  color: #333;
+  flex: 1;
+}
+
+.tips-section {
+  background: #FFF7F0;
+  border-radius: 16rpx;
+  padding: 30rpx;
+}
+
+.tips-title {
+  font-size: 28rpx;
+  color: #FF6B35;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 16rpx;
+}
+
+.tips-item {
+  font-size: 24rpx;
+  color: #666;
+  line-height: 1.8;
+  display: block;
+  margin-bottom: 8rpx;
+}

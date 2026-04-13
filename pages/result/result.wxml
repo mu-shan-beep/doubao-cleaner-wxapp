@@ -1,0 +1,38 @@
+<view class="container">
+  <view class="success-header">
+    <view class="success-icon">✓</view>
+    <text class="success-title">处理完成!</text>
+    <text class="success-subtitle">
+      <text wx:if="{{removeWatermark && hasSubtitle}}">视频已去除水印并添加字幕</text>
+      <text wx:elif="{{removeWatermark}}">视频水印已去除</text>
+      <text wx:elif="{{hasSubtitle}}">字幕已添加</text>
+    </text>
+  </view>
+
+  <view class="video-section">
+    <video src="{{videoUrl}}" controls show-center-play-btn></video>
+  </view>
+
+  <view class="action-buttons">
+    <button class="btn-save" bindtap="saveToAlbum" disabled="{{saving}}">
+      {{saving ? '保存中...' : '保存到相册'}}
+    </button>
+    <button class="btn-share" open-type="share">分享给好友</button>
+  </view>
+
+  <view class="subtitle-preview" wx:if="{{hasSubtitle && subtitles.length > 0}}">
+    <text class="section-title">字幕预览</text>
+    <scroll-view scroll-y class="subtitle-list">
+      <view wx:for="{{subtitles}}" wx:key="index" class="subtitle-item">
+        <text class="subtitle-time">{{item.time}}</text>
+        <text class="subtitle-text">{{item.text}}</text>
+      </view>
+    </scroll-view>
+  </view>
+
+  <view class="tips-section">
+    <text class="tips-title">温馨提示</text>
+    <text class="tips-item">• 保存视频需要授权相册权限</text>
+    <text class="tips-item">• 视频链接有效期为2小时，请及时保存</text>
+  </view>
+</view>

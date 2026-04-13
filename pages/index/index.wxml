@@ -1,0 +1,59 @@
+<view class="container">
+  <view class="header">
+    <text class="title">豆包去水印</text>
+    <text class="subtitle">智能去除视频水印 · 自动生成字幕</text>
+  </view>
+
+  <view class="video-preview" bindtap="onPreviewTap">
+    <video wx:if="{{videoSrc}}" src="{{videoSrc}}" class="preview-video" controls show-center-play-btn catchtap="onVideoTap"></video>
+    <view wx:else class="preview-placeholder">
+      <text class="add-icon-text">+</text>
+      <text class="preview-text">点击选择视频</text>
+      <text class="preview-hint">支持 MP4、MOV 格式 · 最大 100MB</text>
+    </view>
+  </view>
+
+  <view class="video-info" wx:if="{{videoInfo}}">
+    <text class="info-tag">{{videoInfo.size}}</text>
+    <text class="info-tag" wx:if="{{videoInfo.duration}}">{{videoInfo.duration}}</text>
+  </view>
+
+  <view class="options">
+    <view class="option-item">
+      <view class="option-info">
+        <text class="option-title">去除水印</text>
+        <text class="option-desc">自动识别并去除豆包AI水印</text>
+      </view>
+      <switch checked="{{removeWatermark}}" bindchange="onWatermarkChange" color="#FF6B35"/>
+    </view>
+
+    <view class="option-item">
+      <view class="option-info">
+        <text class="option-title">添加字幕</text>
+        <text class="option-desc">AI语音识别 + 网红风格字幕</text>
+      </view>
+      <switch checked="{{addSubtitle}}" bindchange="onSubtitleChange" color="#FF6B35"/>
+    </view>
+  </view>
+
+  <view class="progress-section" wx:if="{{processing}}">
+    <progress percent="{{progress}}" stroke-width="8" activeColor="#FF6B35" backgroundColor="#FFE4D6" border-radius="4"/>
+    <text class="progress-text">{{processStep}}</text>
+  </view>
+
+  <view class="action-buttons">
+    <button class="btn-primary" bindtap="startProcess" disabled="{{!videoSrc || processing}}">
+      <text wx:if="{{processing}}">处理中 {{progress}}%</text>
+      <text wx:else>开始处理</text>
+    </button>
+    <button class="btn-secondary" bindtap="reset" disabled="{{processing}}">重置</button>
+  </view>
+
+  <view class="tips">
+    <text class="tips-title">使用说明</text>
+    <text class="tips-item">1. 点击上方区域选择视频文件</text>
+    <text class="tips-item">2. 根据需要开启/关闭水印去除和字幕功能</text>
+    <text class="tips-item">3. 点击"开始处理"等待完成</text>
+    <text class="tips-item">4. 处理完成后可预览并保存到相册</text>
+  </view>
+</view>

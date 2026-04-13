@@ -1,0 +1,9 @@
+{
+  "name": "subtitleBurn",
+  "version": "1.0.0",
+  "description": "字幕烧录云函数 - 使用 FFmpeg 将 ASS 字幕烧录到视频",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}
